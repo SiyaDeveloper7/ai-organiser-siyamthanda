@@ -18,12 +18,3 @@ Open http://localhost:8080. Without a key it runs in a basic keyword mode, which
 - Each item carries a quote, and the backend checks the quote exists in your notes. This does not prove the item is correct.
 - SQLite in a Docker volume is enough for one user.
 
-## How I used AI
-Claude wrote the first version of this code. TODO: describe what you tested and changed.
-
-## Where the AI got it wrong
-TODO: record a real example from your own testing and how you fixed it.
-
-## With more time
-Edit items, automated tests, search past notes, group by project.
-Known limits: single user, no login, pasting the same notes twice duplicates items.
